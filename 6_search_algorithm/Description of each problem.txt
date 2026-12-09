@@ -1,0 +1,29 @@
+1. simple_path.txt
+-Basic straight-line path test: verifie correct path extraction.
+
+2. branching_paths.txt
+-Multiple branches, one shortest path: test BFS optimality.
+
+3. cyclic_graph.txt
+-Graph with cycles: test DFS/BFS to handle revisiting prevention.
+
+4. tree_structure.txt
+-Tree-like structure: test DFS and IDDFS efficiency.
+
+5. dense_network.txt
+-Dense graph: test large branching and node generation count.
+
+6. heuristic_test.txt
+-Designed for GBFS / A* to use coordinates effectively.
+
+7. multiple_goals.txt
+-Multiple destinations: check loop for multiple outputs.
+
+8. disconnected_graph.txt
+-No valid path: ensure algorithm gracefully reports “No path found”.
+
+9. deep_path.txt
+-Long single chain: test IDDFS and depth limits.
+
+10. weighted_detour.txt
+-For A* testing, has a shorter path in edges but longer real distance.

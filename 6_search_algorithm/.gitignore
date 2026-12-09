@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.metrics_temp
+/testResult.xlsx
+/Search_Algorithm_Analysis.docx
