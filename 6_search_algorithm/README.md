@@ -1,30 +1,30 @@
-# AI-Group A2A 图搜索项目
+# AI-Group A2A Graph Search Project
 
-从文本文件读取节点坐标、带权有向边、起点和目标，比较 DFS、BFS、GBFS、A*（`AS`）、IDDFS 和 IDA*（`IDAS`）的搜索结果。`PathFinder-test.txt` 提供了一个带有两个目标的示例。
+This project reads node coordinates, weighted directed edges, a start node, and goal nodes from a text file. It compares the search results of DFS, BFS, GBFS, A* (`AS`), IDDFS, and IDA* (`IDAS`). `PathFinder-test.txt` provides an example with two goal nodes.
 
-## Windows 环境配置
+## Set up on Windows
 
-在包含 `search.py` 的目录中打开 PowerShell。项目使用 Python 3，图形界面需要安装带 Tcl/Tk 的 Python。
+Open PowerShell in the folder containing `search.py`. The project uses Python 3. To run the graphical interface, use a Python installation with Tcl/Tk support.
 
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
-## 运行
+## Run the program
 
 ```powershell
-# 命令行示例
+# Run A* from the command line with the sample input file
 .\.venv\Scripts\python.exe search.py PathFinder-test.txt AS
 
-# 打开图形界面，在窗口中选择输入文件和算法
+# Open the graphical interface, then select an input file and an algorithm
 .\.venv\Scripts\python.exe visualizer.py
 
-# 批量运行 testcase 目录中的用例，生成 testResult.xlsx
+# Run the test cases in the testcase folder and generate testResult.xlsx
 .\.venv\Scripts\python.exe run_tests.py
 
-# 根据 Excel 结果生成 Search_Algorithm_Analysis.docx
+# Generate Search_Algorithm_Analysis.docx from the Excel results
 .\.venv\Scripts\python.exe generate_docs.py
 ```
 
-命令行搜索和图形界面使用 Python 标准库。`requirements.txt` 中的第三方依赖用于批量测试和报告生成。
+The command-line search and graphical interface use the Python standard library. The third-party packages in `requirements.txt` are used for batch testing and report generation.
